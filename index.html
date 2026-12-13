@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Потренируйтесь распознавать обман в звонках, сообщениях, письмах и на сайтах. 12 интерактивных ситуаций с разбором ответов.">
+  <title>Антискам — тренажёр цифровой грамотности</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preload" href="assets/onest.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap top">
+    <a class="brand" href="#home"><img src="assets/logo.svg" alt="" width="34" height="37">Антискам</a>
+    <nav aria-label="Основная навигация"></nav>
+    <a id="score" href="#stats"></a>
+  </div></header>
+  <aside id="warning" hidden>Хранилище недоступно. Прогресс сохранится только до обновления страницы.</aside>
+  <main class="wrap" tabindex="-1"><noscript>Для тренажёра нужен JavaScript. Включите его и перезагрузите страницу.</noscript></main>
+  <footer class="wrap">Антискам · Учебный проект <a href="https://github.com/Kkisser/antiscam" target="_blank" rel="noopener">Код на GitHub ↗</a></footer>
+  <dialog aria-labelledby="prompt"><h2 id="prompt">Сбросить прогресс?</h2><p>Все ответы и баллы на этом устройстве будут удалены.</p>
+    <form method="dialog"><button class="soft" value="cancel">Отмена</button> <button class="primary" value="reset">Сбросить</button></form>
+  </dialog>
+</body></html>
